@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AXON — KI-Automatisierung für Ihr Unternehmen</title>
+  <meta name="description" content="AXON ist Ihre KI-Agentur für Automatisierung: intelligente Chatbots, automatisierte Workflows und individuelle KI-Lösungen, die Zeit sparen und Umsatz steigern.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>▊</text></svg>">
+</head>
+<body>
+
+  <!-- ── Navigation ───────────────────────────────────────────── -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="logo" href="#top"><span class="logo-prompt">~/</span>axon<span class="cursor">▊</span></a>
+      <nav class="nav-links">
+        <a href="#leistungen">leistungen</a>
+        <a href="#prozess">prozess</a>
+        <a href="#preise">preise</a>
+        <a href="#faq">faq</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#kontakt">[ Erstgespräch&nbsp;→ ]</a>
+      <button class="nav-toggle" aria-label="Menü öffnen">≡</button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ── Hero ─────────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="container">
+        <p class="badge reveal"><span class="dot"></span> 2 Projektplätze im Juli frei</p>
+        <h1 class="reveal">KI-Automatisierung,<br>die für Sie <span class="hl-green">arbeitet</span>.</h1>
+        <p class="lead reveal">
+          Wir entwickeln KI-Agenten, Chatbots und automatisierte Workflows,
+          die repetitive Arbeit übernehmen — damit Ihr Team sich auf das
+          konzentriert, was wirklich zählt.
+        </p>
+        <div class="cta-row reveal">
+          <a class="btn btn-primary" href="#kontakt">[ Kostenloses Erstgespräch → ]</a>
+          <a class="btn btn-ghost" href="#leistungen">[ Leistungen ansehen ]</a>
+        </div>
+
+        <!-- Terminal-Demo -->
+        <div class="terminal reveal" aria-hidden="true">
+          <div class="terminal-bar">
+            <span class="tl-dot red"></span><span class="tl-dot yellow"></span><span class="tl-dot green"></span>
+            <span class="terminal-title">axon — agents · 3 aktiv</span>
+          </div>
+          <div class="terminal-tabs" id="term-tabs">
+            <button class="term-tab active" data-tab="0">1: support-bot</button>
+            <button class="term-tab" data-tab="1">2: lead-engine</button>
+            <button class="term-tab" data-tab="2">3: invoice-ai</button>
+          </div>
+          <div class="terminal-body">
+            <pre id="term-output"></pre>
+          </div>
+          <div class="terminal-status">
+            <span><b>←/→</b> Agent wechseln</span>
+            <span><b>l</b> Logs</span>
+            <span><b>q</b> Beenden</span>
+            <span class="status-right">cpu 3% · mem 412mb · uptime 142d</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Stats ────────────────────────────────────────────────── -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal"><span class="stat-num hl-green" data-count="30">0</span><span class="stat-suffix">+</span><p>umgesetzte KI-Projekte</p></div>
+        <div class="stat reveal"><span class="stat-num hl-cyan" data-count="12000">0</span><span class="stat-suffix">+</span><p>automatisierte Arbeitsstunden / Jahr</p></div>
+        <div class="stat reveal"><span class="stat-num hl-magenta" data-count="93">0</span><span class="stat-suffix">%</span><p>weniger manuelle Routineaufgaben</p></div>
+        <div class="stat reveal"><span class="stat-num hl-yellow" data-count="14">0</span><span class="stat-suffix">&nbsp;Tage</span><p>von Kickoff bis zum ersten Agenten</p></div>
+      </div>
+    </section>
+
+    <!-- ── Leistungen ───────────────────────────────────────────── -->
+    <section class="section" id="leistungen">
+      <div class="container">
+        <p class="sec-cmd reveal"><span class="prompt">$</span> ls ./leistungen</p>
+        <h2 class="reveal">Was wir für Sie <span class="hl-cyan">bauen</span></h2>
+        <p class="sec-sub reveal">Von der ersten Idee bis zum laufenden System — alles aus einer Hand.</p>
+
+        <div class="grid grid-3">
+          <article class="panel reveal">
+            <span class="panel-tag">01</span>
+            <h3><span class="hl-green">▸</span> KI-Chatbots &amp; Assistenten</h3>
+            <p>Intelligente Assistenten, die Kundenanfragen rund um die Uhr beantworten — angebunden an Ihre Systeme, trainiert auf Ihr Wissen.</p>
+            <ul>
+              <li>Kundensupport-Automatisierung</li>
+              <li>Interne Wissens-Assistenten</li>
+              <li>Mehrsprachig &amp; DSGVO-konform</li>
+            </ul>
+          </article>
+          <article class="panel reveal">
+            <span class="panel-tag">02</span>
+            <h3><span class="hl-cyan">▸</span> Workflow-Automatisierung</h3>
+            <p>Wir verbinden Ihre Tools und lassen KI-Agenten wiederkehrende Prozesse komplett übernehmen — fehlerfrei und rund um die Uhr.</p>
+            <ul>
+              <li>E-Mail- &amp; Dokumenten-Verarbeitung</li>
+              <li>CRM- &amp; ERP-Integrationen</li>
+              <li>Angebots- &amp; Rechnungsprozesse</li>
+            </ul>
+          </article>
+          <article class="panel reveal">
+            <span class="panel-tag">03</span>
+            <h3><span class="hl-magenta">▸</span> Lead-Generierung mit KI</h3>
+            <p>Automatisierte Systeme, die Leads finden, qualifizieren und personalisiert ansprechen — Ihr Vertrieb übernimmt erst beim warmen Kontakt.</p>
+            <ul>
+              <li>Lead-Recherche &amp; Anreicherung</li>
+              <li>Personalisierte Outreach-Sequenzen</li>
+              <li>Automatisches Lead-Scoring</li>
+            </ul>
+          </article>
+          <article class="panel reveal">
+            <span class="panel-tag">04</span>
+            <h3><span class="hl-yellow">▸</span> Daten &amp; Insights</h3>
+            <p>Aus verstreuten Daten werden Entscheidungsgrundlagen: automatisierte Reports, Dashboards und Prognosen direkt in Ihrem Workflow.</p>
+            <ul>
+              <li>Automatisierte Reportings</li>
+              <li>Datenextraktion aus Dokumenten</li>
+              <li>Prognosen &amp; Anomalie-Erkennung</li>
+            </ul>
+          </article>
+          <article class="panel reveal">
+            <span class="panel-tag">05</span>
+            <h3><span class="hl-blue">▸</span> Individuelle KI-Entwicklung</h3>
+            <p>Wenn Standard nicht reicht: maßgeschneiderte KI-Lösungen, sicher integriert in Ihre bestehende Infrastruktur.</p>
+            <ul>
+              <li>Eigene KI-Agenten &amp; Pipelines</li>
+              <li>API-Entwicklung &amp; Hosting</li>
+              <li>Self-hosted &amp; Open-Source-Modelle</li>
+            </ul>
+          </article>
+          <article class="panel reveal">
+            <span class="panel-tag">06</span>
+            <h3><span class="hl-green">▸</span> KI-Strategie &amp; Beratung</h3>
+            <p>Wir identifizieren die Prozesse mit dem größten Automatisierungspotenzial und bauen Ihre KI-Roadmap — ehrlich und ohne Buzzwords.</p>
+            <ul>
+              <li>Potenzial-Analyse &amp; Audit</li>
+              <li>KI-Roadmap &amp; Priorisierung</li>
+              <li>Team-Schulungen &amp; Enablement</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Prozess ──────────────────────────────────────────────── -->
+    <section class="section" id="prozess">
+      <div class="container">
+        <p class="sec-cmd reveal"><span class="prompt">$</span> cat ./prozess.md</p>
+        <h2 class="reveal">In 4 Schritten zur <span class="hl-magenta">Automatisierung</span></h2>
+        <p class="sec-sub reveal">Klar strukturiert, transparent und ohne monatelange Projektlaufzeiten.</p>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-num hl-green">[01]</span>
+            <div>
+              <h3>Analyse</h3>
+              <p>Im kostenlosen Erstgespräch analysieren wir Ihre Prozesse und identifizieren, wo KI den größten Hebel hat. Sie erhalten eine konkrete Einschätzung — keine Verkaufsshow.</p>
+            </div>
+          </div>
+          <div class="step reveal">
+            <span class="step-num hl-cyan">[02]</span>
+            <div>
+              <h3>Konzept &amp; Prototyp</h3>
+              <p>Innerhalb von 14 Tagen entwickeln wir einen funktionierenden Prototyp. Sie sehen früh, was die Lösung kann — bevor Sie sich langfristig festlegen.</p>
+            </div>
+          </div>
+          <div class="step reveal">
+            <span class="step-num hl-magenta">[03]</span>
+            <div>
+              <h3>Integration</h3>
+              <p>Wir integrieren die Lösung in Ihre bestehenden Systeme und Workflows, schulen Ihr Team und stellen sicher, dass alles sauber läuft.</p>
+            </div>
+          </div>
+          <div class="step reveal">
+            <span class="step-num hl-yellow">[04]</span>
+            <div>
+              <h3>Betrieb &amp; Optimierung</h3>
+              <p>KI-Systeme werden besser, wenn man sie pflegt. Wir monitoren, optimieren und erweitern Ihre Automatisierungen kontinuierlich.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Warum AXON ───────────────────────────────────────────── -->
+    <section class="section" id="warum">
+      <div class="container">
+        <p class="sec-cmd reveal"><span class="prompt">$</span> diff axon andere-agenturen</p>
+        <h2 class="reveal">Warum <span class="hl-green">AXON</span>?</h2>
+
+        <div class="grid grid-2 compare">
+          <div class="panel panel-diff-plus reveal">
+            <h3 class="hl-green">+ Mit AXON</h3>
+            <ul class="diff-list">
+              <li><span class="hl-green">+</span> Funktionierender Prototyp in 14 Tagen</li>
+              <li><span class="hl-green">+</span> Festpreise statt endloser Stundenabrechnung</li>
+              <li><span class="hl-green">+</span> Direkter Draht zu den Entwicklern</li>
+              <li><span class="hl-green">+</span> DSGVO-konform, Hosting in der EU möglich</li>
+              <li><span class="hl-green">+</span> Messbare Ergebnisse statt Buzzword-Folien</li>
+            </ul>
+          </div>
+          <div class="panel panel-diff-minus reveal">
+            <h3 class="hl-red">− Klassische Agentur</h3>
+            <ul class="diff-list">
+              <li><span class="hl-red">−</span> Monatelange Konzeptphasen</li>
+              <li><span class="hl-red">−</span> Intransparente Abrechnungen</li>
+              <li><span class="hl-red">−</span> Account-Manager statt Experten</li>
+              <li><span class="hl-red">−</span> Blackbox-Lösungen ohne Datenkontrolle</li>
+              <li><span class="hl-red">−</span> PowerPoint statt Produktivsystem</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Preise ───────────────────────────────────────────────── -->
+    <section class="section" id="preise">
+      <div class="container">
+        <p class="sec-cmd reveal"><span class="prompt">$</span> cat ./preise.txt</p>
+        <h2 class="reveal">Transparente <span class="hl-yellow">Preise</span></h2>
+        <p class="sec-sub reveal">Keine versteckten Kosten. Jedes Projekt startet mit einem kostenlosen Erstgespräch.</p>
+
+        <div class="grid grid-3 pricing">
+          <article class="panel price-card reveal">
+            <h3>Starter</h3>
+            <p class="price"><span class="hl-green">ab 2.900&nbsp;€</span><span class="price-period"> einmalig</span></p>
+            <p class="price-desc">Für den ersten konkreten Use Case — schnell live, schnell Ergebnisse.</p>
+            <ul>
+              <li><span class="hl-green">✓</span> 1 KI-Automatisierung oder Chatbot</li>
+              <li><span class="hl-green">✓</span> Anbindung an 2 Ihrer Tools</li>
+              <li><span class="hl-green">✓</span> Go-live in 2–3 Wochen</li>
+              <li><span class="hl-green">✓</span> 30 Tage Support inklusive</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#kontakt">[ Projekt anfragen ]</a>
+          </article>
+
+          <article class="panel price-card price-featured reveal">
+            <span class="featured-tag">★ beliebt</span>
+            <h3>Growth</h3>
+            <p class="price"><span class="hl-green">ab 1.900&nbsp;€</span><span class="price-period"> / Monat</span></p>
+            <p class="price-desc">Kontinuierliche Automatisierung als Partnerschaft — wir bauen jeden Monat weiter aus.</p>
+            <ul>
+              <li><span class="hl-green">✓</span> Laufende Entwicklung neuer Automatisierungen</li>
+              <li><span class="hl-green">✓</span> Unbegrenzte Tool-Integrationen</li>
+              <li><span class="hl-green">✓</span> Monitoring, Wartung &amp; Optimierung</li>
+              <li><span class="hl-green">✓</span> Prioritäts-Support &amp; monatliches Review</li>
+              <li><span class="hl-green">✓</span> Monatlich kündbar</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="#kontakt">[ Erstgespräch buchen → ]</a>
+          </article>
+
+          <article class="panel price-card reveal">
+            <h3>Enterprise</h3>
+            <p class="price"><span class="hl-green">individuell</span></p>
+            <p class="price-desc">Für komplexe Anforderungen, eigene Infrastruktur und hohe Compliance-Ansprüche.</p>
+            <ul>
+              <li><span class="hl-green">✓</span> Individuelle KI-Entwicklung</li>
+              <li><span class="hl-green">✓</span> Self-hosted / On-Premise-Betrieb</li>
+              <li><span class="hl-green">✓</span> SLA &amp; dedizierter Ansprechpartner</li>
+              <li><span class="hl-green">✓</span> Team-Schulungen &amp; Workshops</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="#kontakt">[ Kontakt aufnehmen ]</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Testimonials ─────────────────────────────────────────── -->
+    <section class="section" id="stimmen">
+      <div class="container">
+        <p class="sec-cmd reveal"><span class="prompt">$</span> tail -f ./feedback.log</p>
+        <h2 class="reveal">Was Kunden <span class="hl-cyan">sagen</span></h2>
+
+        <div class="grid grid-3">
+          <figure class="panel quote reveal">
+            <blockquote>„Unser Support-Aufkommen wird zu 70&nbsp;% automatisch beantwortet. Das Team kümmert sich endlich wieder um die komplexen Fälle.“</blockquote>
+            <figcaption><span class="hl-green">›</span> M. Berger — COO, E-Commerce</figcaption>
+          </figure>
+          <figure class="panel quote reveal">
+            <blockquote>„Vom Erstgespräch bis zum laufenden System in drei Wochen. So pragmatisch habe ich noch keine Agentur erlebt.“</blockquote>
+            <figcaption><span class="hl-cyan">›</span> S. Krüger — Geschäftsführerin, B2B-Dienstleistung</figcaption>
+          </figure>
+          <figure class="panel quote reveal">
+            <blockquote>„Die Rechnungsverarbeitung läuft jetzt komplett automatisch. Wir sparen jede Woche einen ganzen Arbeitstag.“</blockquote>
+            <figcaption><span class="hl-magenta">›</span> T. Wagner — CFO, Handwerk &amp; Bau</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ──────────────────────────────────────────────────── -->
+    <section class="section" id="faq">
+      <div class="container container-narrow">
+        <p class="sec-cmd reveal"><span class="prompt">$</span> man axon | grep -A1 "faq"</p>
+        <h2 class="reveal">Häufige <span class="hl-magenta">Fragen</span></h2>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary><span class="faq-marker">[?]</span> Wie schnell sehen wir erste Ergebnisse?</summary>
+            <p>In der Regel innerhalb von 14 Tagen: Nach dem Kickoff bauen wir zuerst einen funktionierenden Prototyp für Ihren wichtigsten Use Case. Vollständige Integrationen dauern je nach Komplexität 2–6 Wochen.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span class="faq-marker">[?]</span> Brauchen wir eigenes technisches Know-how?</summary>
+            <p>Nein. Wir übernehmen Entwicklung, Integration und Betrieb komplett. Ihr Team bekommt eine Einführung und kann die Systeme ohne Programmierkenntnisse nutzen.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span class="faq-marker">[?]</span> Wie steht es um Datenschutz und DSGVO?</summary>
+            <p>Datenschutz ist bei uns Standard, kein Add-on: EU-Hosting, Auftragsverarbeitungsverträge und auf Wunsch self-hosted Open-Source-Modelle, bei denen Ihre Daten Ihr Haus nie verlassen.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span class="faq-marker">[?]</span> Mit welchen Tools arbeitet ihr?</summary>
+            <p>Wir sind tool-agnostisch und integrieren uns in Ihre bestehende Landschaft — von CRM (HubSpot, Salesforce, Pipedrive) über ERP und E-Mail bis zu individuellen APIs und Datenbanken.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span class="faq-marker">[?]</span> Was passiert, wenn die Lösung nicht funktioniert?</summary>
+            <p>Deshalb starten wir mit einem Prototyp: Sie sehen früh und mit geringem Risiko, ob der Ansatz trägt. Überzeugt das Ergebnis nicht, brechen wir ab — ohne langfristige Vertragsbindung.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary><span class="faq-marker">[?]</span> Lohnt sich KI auch für kleinere Unternehmen?</summary>
+            <p>Gerade dort: Wenn wenige Leute viele Aufgaben stemmen, hat Automatisierung den größten Effekt. Unsere Starter-Projekte sind genau dafür gemacht.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA ──────────────────────────────────────────────────── -->
+    <section class="section cta-final" id="kontakt">
+      <div class="container container-narrow">
+        <div class="panel cta-panel reveal">
+          <p class="sec-cmd"><span class="prompt">$</span> ./erstgespraech --kostenlos --unverbindlich</p>
+          <h2>Bereit, Zeit zu <span class="hl-green">sparen</span>?</h2>
+          <p class="sec-sub">
+            In 30 Minuten zeigen wir Ihnen, welche Ihrer Prozesse sich automatisieren
+            lassen — kostenlos und unverbindlich.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:hallo@axon-ai.de?subject=Erstgespräch">[ Erstgespräch buchen → ]</a>
+            <a class="btn btn-ghost" href="mailto:hallo@axon-ai.de">[ hallo@axon-ai.de ]</a>
+          </div>
+          <p class="cta-note">Antwort innerhalb von 24 Stunden <span class="cursor">▊</span></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer (tmux-Statusleiste) ───────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-session">[axon] <span class="hl-green">0:landing*</span></span>
+      <nav class="footer-links">
+        <a href="#leistungen">leistungen</a>
+        <a href="#preise">preise</a>
+        <a href="#">impressum</a>
+        <a href="#">datenschutz</a>
+      </nav>
+      <span class="footer-meta">© 2026 AXON · hallo@axon-ai.de</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
